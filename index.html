@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عنصر — الجدول الدوري والكتلة المولية · Eng Amer Karim · AK125</title>
+<meta name="description" content="عنصر: مستكشف الجدول الدوري من Eng Amer Karim (AK125). ابحث برقم أو رمز أو اسم لأول 36 عنصر، شوف الكتلة الذرية والتصنيف والبروتونات والنيوترونات، واحسب الكتلة المولية لأي صيغة.">
+<meta name="author" content="Eng Amer Karim">
+<meta name="theme-color" content="#f1f2f9">
+<meta property="og:title" content="عنصر — الجدول الدوري والكتلة المولية · Eng Amer Karim · AK125">
+<meta property="og:description" content="36 عنصر بأرقامهم، وكتلة مولية لأي صيغة.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23171a2b'/%3E%3Ccircle cx='50' cy='50' r='9' fill='%23a5b4fc'/%3E%3Cellipse cx='50' cy='50' rx='30' ry='12' fill='none' stroke='%236366f1' stroke-width='3'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Eng Amer Karim",
+  "identifier": "AK125",
+  "url": "https://eng-amer-karim.vercel.app/",
+  "jobTitle": "Engineer",
+  "sameAs": [
+    "https://github.com/amerkarimhm",
+    "https://www.youtube.com/@Elfolazy",
+    "https://www.instagram.com/amer_karim181",
+    "https://cv-amer.vercel.app/"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "عنصر — الجدول الدوري والكتلة المولية",
+  "applicationCategory": "EducationalApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "ar",
+  "author": { "@type": "Person", "name": "Eng Amer Karim", "identifier": "AK125" },
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EGP" }
+}
+</script>
+<style>
+*{box-sizing:border-box}
+:root{
+  --bg:#f1f2f9; --card:#ffffff; --ink:#171a2b; --ink2:#2b2f45;
+  --muted:#6c7288; --line:#e2e4f0; --indigo:#4338ca; --indigo2:#6366f1;
+  --teal:#0e7490; --green:#15803d; --rose:#be123c; --amber:#b45309;
+  --mono:"Consolas","SF Mono",ui-monospace,monospace;
+  --r:16px;
+}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(900px 520px at 10% -10%,#e7e9f8 0%,var(--bg) 60%) fixed;color:var(--ink);
+  line-height:1.75;-webkit-font-smoothing:antialiased;
+  font-family:"Segoe UI",Tahoma,system-ui,-apple-system,"Noto Kufi Arabic",sans-serif}
+h1,h2,h3{margin:0 0 .5em;line-height:1.26;font-weight:800;letter-spacing:-.4px}
+p{margin:0 0 1em}
+a{color:var(--indigo);text-decoration:none;border-bottom:2px solid rgba(67,56,202,.22)}
+a:hover{color:var(--teal);border-bottom-color:var(--teal)}
+.wrapon{width:min(1060px,92vw);margin-inline:auto}
+.skip{position:absolute;inset-inline-start:-999px;top:8px;background:var(--indigo);color:#fff;padding:8px 14px;border-radius:10px;z-index:99;font-weight:900}
+.skip:focus{inset-inline-start:12px}
+
+header.site{position:sticky;top:0;z-index:40;background:rgba(241,242,249,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topbar{display:flex;align-items:center;gap:14px;min-height:64px;flex-wrap:wrap;padding:8px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:15.5px;color:var(--ink);border:0;white-space:nowrap}
+.brand .mark{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,#171a2b,#4338ca);color:#c7d2fe;font-family:var(--mono);font-size:14px;font-weight:900;
+  box-shadow:0 6px 16px rgba(67,56,202,.25)}
+.brand small{display:block;font-size:11px;color:var(--muted);font-weight:700;letter-spacing:.3px}
+nav.mainnav{display:flex;gap:4px;margin-inline-start:auto;flex-wrap:wrap}
+nav.mainnav a{font-size:13.5px;color:var(--muted);padding:7px 11px;border-radius:9px;border:0;font-weight:700}
+nav.mainnav a:hover{background:#e7e9f8;color:var(--ink)}
+.sndbtn{background:#fff;border:1px solid var(--line);color:var(--ink2);font:inherit;font-size:12.5px;font-weight:800;
+  padding:7px 12px;border-radius:10px;cursor:pointer}
+.sndbtn[aria-pressed="true"]{background:#eef0ff;border-color:#c7cbf8;color:var(--indigo)}
+
+.hero{padding:44px 0 16px;display:grid;grid-template-columns:1.1fr .9fr;gap:26px;align-items:center}
+.hero h1{font-size:clamp(30px,4.6vw,48px)}
+.hero h1 span{color:var(--indigo)}
+.hero .lead{font-size:clamp(15px,1.7vw,17.5px);color:var(--muted);max-width:50ch;margin-bottom:18px}
+.cta{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;font:inherit;font-weight:900;font-size:14.5px;padding:12px 20px;
+  border-radius:12px;border:1px solid transparent;cursor:pointer;background:var(--indigo);color:#fff;
+  box-shadow:0 10px 24px rgba(67,56,202,.2)}
+.btn:hover{background:#3730a3;transform:translateY(-1px)}
+.btn.ghost{background:#fff;color:var(--ink2);border-color:var(--line);box-shadow:none}
+.btn.ghost:hover{background:#eef0ff;color:var(--indigo)}
+
+.scene{position:relative;background:#171a2b;border-radius:22px;padding:16px;overflow:hidden;
+  box-shadow:0 24px 54px -30px rgba(23,26,43,.7)}
+.scene:before{content:"";position:absolute;inset:0;background:radial-gradient(300px 170px at 70% 120%,rgba(99,102,241,.28),transparent 70%)}
+.scene svg{display:block;width:100%;height:auto;position:relative}
+.scene .cap{position:relative;text-align:center;font-size:11.5px;font-weight:800;color:#9aa0bd;margin-top:2px}
+.on-orbit{animation:onSpin 12s linear infinite;transform-origin:150px 88px}
+.on-orbit.b{animation-duration:16s;animation-direction:reverse}
+@keyframes onSpin{to{transform:rotate(360deg)}}
+
+section{padding:28px 0}
+.sec-head{display:flex;align-items:flex-end;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.sec-head h2{font-size:clamp(21px,2.6vw,28px);margin:0}
+.sec-head p{color:var(--muted);margin:0;font-size:14.5px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px;
+  box-shadow:0 18px 44px -36px rgba(23,26,43,.45)}
+
+.fld{display:flex;flex-direction:column;gap:6px}
+.fld label{font-size:11.5px;color:var(--muted);font-weight:900}
+input[type="text"]{width:100%;font-family:var(--mono);font-size:15px;font-weight:800;padding:11px 12px;
+  border:1px solid var(--line);border-radius:11px;background:#fbfbff;color:var(--ink);
+  direction:ltr;text-align:left;unicode-bidi:isolate}
+input[type="text"]:focus{outline:2px solid rgba(67,56,202,.25);border-color:#c7cbf8}
+.on-acts{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:12px}
+.mini{font:inherit;font-size:12.5px;font-weight:900;padding:8px 13px;border-radius:9px;border:1px solid var(--line);
+  background:#fff;color:var(--ink2);cursor:pointer}
+.mini:hover{background:#eef0ff;color:var(--indigo);border-color:#c7cbf8}
+.mini.spacer{margin-inline-start:auto}
+
+.on-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:14px;margin-top:14px;align-items:start}
+.on-list{max-height:430px;overflow:auto;border:1px solid var(--line);border-radius:13px}
+.on-row{display:grid;grid-template-columns:44px 54px 1fr 82px;gap:8px;align-items:center;padding:8px 10px;
+  border-bottom:1px solid var(--line);cursor:pointer;font-size:13px}
+.on-row:last-child{border-bottom:0}
+.on-row:hover{background:#f6f7ff}
+.on-row.sel{background:#eef0ff;box-shadow:inset 3px 0 0 var(--indigo)}
+.on-row .no{font-family:var(--mono);font-weight:900;color:var(--muted);font-size:12px;direction:ltr;text-align:center}
+.on-row .sym{font-family:var(--mono);font-weight:900;font-size:15px;color:var(--indigo);direction:ltr;text-align:center;
+  background:#eef0ff;border-radius:7px;padding:2px 0}
+.on-row .nm{font-weight:800;color:var(--ink)}
+.on-row .ms{font-family:var(--mono);font-size:12px;color:var(--muted);direction:ltr;text-align:right}
+
+.on-detail{background:#fbfbff;border:1px solid var(--line);border-radius:14px;padding:16px}
+.on-badge{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.on-badge .big{width:64px;height:64px;border-radius:14px;background:linear-gradient(135deg,#4338ca,#6366f1);
+  color:#fff;display:grid;place-items:center;font-family:var(--mono);font-size:24px;font-weight:900}
+.on-badge .txt b{display:block;font-size:18px}
+.on-badge .txt span{font-size:12.5px;color:var(--muted);font-weight:800}
+.on-facts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.on-facts div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+.on-facts .k{font-size:11px;font-weight:900;color:var(--muted)}
+.on-facts .v{font-family:var(--mono);font-size:14.5px;font-weight:900;color:var(--ink);direction:ltr;text-align:left}
+
+.on-mass{margin-top:14px}
+.on-result{margin-top:14px;background:#fbfbff;border:1px dashed #c7cbf8;border-radius:12px;padding:12px 14px;
+  font-family:var(--mono);font-size:14px;font-weight:900;color:var(--ink);direction:ltr;text-align:left;unicode-bidi:isolate}
+.on-result b{color:var(--indigo)}
+.on-err{margin-top:12px;font-size:13px;font-weight:800;color:#9f1239;background:#fff1f4;border:1px solid #f3c2ce;
+  border-radius:10px;padding:10px 12px;display:none}
+.on-err.show{display:block}
+.note{font-size:12.5px;color:var(--muted);margin-top:10px}
+
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.card2{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:16px 18px}
+.card2 h3{font-size:16px;margin-bottom:6px}
+.card2 p,.card2 li{font-size:13.8px;color:var(--muted)}
+.card2 ul{margin:0;padding-inline-start:20px}
+.ak{font-family:var(--mono);font-weight:900;color:var(--indigo)}
+
+footer.site{border-top:1px solid var(--line);margin-top:24px;padding:22px 0 30px;background:rgba(255,255,255,.65)}
+footer.site .frow{display:flex;gap:14px;justify-content:space-between;align-items:flex-start;flex-wrap:wrap}
+footer.site .fbrand{font-weight:900;font-size:14.5px;color:var(--ink)}
+footer.site .fmeta{font-size:12.5px;color:var(--muted)}
+footer.site nav{display:flex;gap:12px;flex-wrap:wrap}
+footer.site nav a{font-size:13px;font-weight:800;border:0;color:var(--muted)}
+footer.site nav a:hover{color:var(--indigo)}
+
+@media (max-width:860px){
+  .hero{grid-template-columns:1fr;padding-top:26px}
+  .scene{order:-1}
+  .on-grid{grid-template-columns:1fr}
+  .on-list{max-height:320px}
+  .grid2{grid-template-columns:1fr}
+  nav.mainnav a{padding:6px 8px;font-size:12.5px}
+}
+@media (prefers-reduced-motion:reduce){ .on-orbit{animation:none} }
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#search">تخطَّ إلى المستكشف</a>
+
+<header class="site">
+  <div class="wrapon topbar">
+    <a class="brand" href="#top">
+      <span class="mark">O</span>
+      <span>Eng Amer Karim<span><small>AK125 · عنصر</small></span></span>
+    </a>
+    <nav class="mainnav">
+      <a href="#search">المستكشف</a>
+      <a href="#mass">الكتلة المولية</a>
+      <a href="#about">عن المشروع</a>
+    </nav>
+    <button class="sndbtn" id="sndBtn" aria-pressed="false" title="تشغيل أو كتم الصوت">🔇 الصوت</button>
+  </div>
+</header>
+
+<main>
+<section class="hero wrapon" aria-labelledby="heroh">
+  <div>
+    <h1 id="heroh">العناصر <span>بأرقامها</span></h1>
+    <p class="lead">ابحث بالرقم أو الرمز أو الاسم (عربي أو إنجليزي) في أول 36 عنصر، وشوف الكتلة الذرية والتصنيف وعدد البروتونات والنيوترونات والإلكترونات، واحسب الكتلة المولية لأي صيغة زي H2O أو C6H12O6.</p>
+    <div class="cta">
+      <a class="btn" href="#search">ابدأ البحث</a>
+      <button class="btn ghost" id="massBtn2" type="button">احسب كتلة H2O</button>
+    </div>
+  </div>
+  <div class="scene" aria-hidden="true">
+    <svg viewBox="0 0 300 180" role="presentation">
+      <g direction="ltr">
+        <circle cx="150" cy="88" r="7" fill="#a5b4fc"/>
+        <g class="on-orbit"><ellipse cx="150" cy="88" rx="76" ry="28" fill="none" stroke="#6366f1" stroke-width="2" opacity=".8"/>
+          <circle cx="226" cy="88" r="4.5" fill="#c7d2fe"/></g>
+        <g class="on-orbit b"><ellipse cx="150" cy="88" rx="52" ry="58" fill="none" stroke="#38bdf8" stroke-width="2" opacity=".7" transform="rotate(28 150 88)"/>
+          <circle cx="150" cy="30" r="4.5" fill="#bae6fd"/></g>
+        <text x="150" y="93" font-size="11" text-anchor="middle" fill="#171a2b" font-family="monospace">8</text>
+        <text x="24" y="30" font-size="13" fill="#a5b4fc" font-family="monospace">O</text>
+        <text x="24" y="48" font-size="11" fill="#9aa0bd" font-family="monospace">15.999</text>
+        <text x="24" y="150" font-size="11" fill="#9aa0bd" font-family="monospace">8p · 8n · 8e</text>
+      </g>
+      <text x="270" y="168" font-size="10" text-anchor="end" fill="#9aa0bd" font-family="monospace" direction="rtl">الأكسجين كمثال</text>
+    </svg>
+    <div class="cap">36 عنصر، وكل واحد بأرقامه</div>
+  </div>
+</section>
+
+<section id="search" class="wrapon" aria-labelledby="searchh">
+  <div class="sec-head">
+    <h2 id="searchh">المستكشف</h2>
+    <p>اكتب رقم أو رمز أو اسم، والقايمة بتتقلّص على طول.</p>
+  </div>
+  <div class="panel">
+    <div class="fld">
+      <label for="q">البحث</label>
+      <input id="q" type="text" placeholder="O أو 8 أو أكسجين أو oxygen" spellcheck="false">
+    </div>
+    <div class="on-acts">
+      <button class="mini" id="clearBtn" type="button">فضّي البحث</button>
+      <span class="mini spacer" style="border:0;background:transparent;cursor:default" id="countInfo">36 عنصر</span>
+    </div>
+    <div class="on-grid">
+      <div class="on-list" id="listBox"></div>
+      <div class="on-detail" id="detailBox">
+        <div class="on-badge">
+          <div class="big" id="dSym">—</div>
+          <div class="txt"><b id="dName">اختار عنصر</b><span id="dEn">—</span></div>
+        </div>
+        <div class="on-facts">
+          <div><div class="k">الرقم الذري</div><div class="v" id="dNo">—</div></div>
+          <div><div class="k">الكتلة الذرية</div><div class="v" id="dMass">—</div></div>
+          <div><div class="k">التصنيف</div><div class="v" id="dCat" style="font-size:12.5px">—</div></div>
+          <div><div class="k">النيوترونات</div><div class="v" id="dNeu">—</div></div>
+          <div><div class="k">البروتونات</div><div class="v" id="dPro">—</div></div>
+          <div><div class="k">الإلكترونات</div><div class="v" id="dEle">—</div></div>
+        </div>
+        <p class="note" style="margin-bottom:0">النيوترونات محسوبة لأشهر نظير للعنصر (الكتلة الذرية مقرّبة ناقص الرقم الذري).</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="mass" class="wrapon" aria-labelledby="massh">
+  <div class="sec-head">
+    <h2 id="massh">الكتلة المولية</h2>
+    <p>اكتب الصيغة زي H2O أو NaCl أو Ca(OH)2، والكتلة بتطلع بالجرام/مول.</p>
+  </div>
+  <div class="panel">
+    <div class="fld">
+      <label for="formula">الصيغة</label>
+      <input id="formula" type="text" value="H2O" spellcheck="false" placeholder="H2O">
+    </div>
+    <div class="on-acts">
+      <button class="mini" id="calcBtn" type="button">احسب</button>
+      <button class="mini" id="copyBtn" type="button">انسخ النتيجة</button>
+      <button class="mini spacer" id="h2oBtn" type="button">رجّع H2O</button>
+    </div>
+    <div class="on-err" id="errBox"></div>
+    <div class="on-result" id="massOut">—</div>
+    <p class="note">الأرقام بتتقرّب لـ 3 خانات عشرية، والقوس بيتضرب في اللي بعده زي Ca(OH)2.</p>
+  </div>
+</section>
+
+<section id="about" class="wrapon" aria-labelledby="abouth">
+  <div class="sec-head">
+    <h2 id="abouth">عن المشروع</h2>
+  </div>
+  <div class="grid2">
+    <div class="card2">
+      <h3>إيه اللي جواه</h3>
+      <ul>
+        <li>أول 36 عنصر (من الهيدروجين للكريبتون) بالرقم والرمز والاسم بالعربي والإنجليزي.</li>
+        <li>الكتلة الذرية والتصنيف وعدد البروتونات والنيوترونات والإلكترونات لكل عنصر.</li>
+        <li>بحث فوري بالرقم أو الرمز أو أي جزء من الاسم العربي أو الإنجليزي.</li>
+        <li>حاسبة كتلة مولية بتفهم الأرقام بعد الرمز والأقواس.</li>
+      </ul>
+    </div>
+    <div class="card2">
+      <h3>ملاحظات</h3>
+      <ul>
+        <li>الكتل الذرية بالجرام/مول، والنيوترونات لأشهر نظير.</li>
+        <li>الرمز الغلط في الصيغة بيوقف الحساب وبيقولك أنهي رمز مش معروف.</li>
+        <li>الأرقام بتتقرّب في العرض بس، والحساب بالقيمة الكاملة.</li>
+        <li>كل حاجة في المتصفح. اختصار: <span class="ak">M</span> يكتم الصوت.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrapon frow">
+    <div>
+      <div class="fbrand">Eng Amer Karim · <span class="ak">AK125</span></div>
+      <div class="fmeta">عنصر · الجدول الدوري والكتلة المولية · كل الحساب في المتصفح</div>
+    </div>
+    <nav>
+      <a href="#search">المستكشف</a>
+      <a href="#mass">الكتلة المولية</a>
+      <a href="#about">عن المشروع</a>
+      <a href="#top">فوق</a>
+    </nav>
+  </div>
+</footer>
+<script>
+(function(){
+  "use strict";
+  var KEY = "onsor.v1";
+  var state = { muted: true, selected: 8 };
+
+  var EL = [
+    [1,"H","Hydrogen","هيدروجين",1.008,"لافلز",0],
+    [2,"He","Helium","هيليوم",4.0026,"غاز نبيل",2],
+    [3,"Li","Lithium","ليثيوم",6.94,"فلز قلوي",4],
+    [4,"Be","Beryllium","بيريليوم",9.0122,"فلز قلوي أرضي",5],
+    [5,"B","Boron","بورون",10.81,"شبه فلز",6],
+    [6,"C","Carbon","كربون",12.011,"لافلز",6],
+    [7,"N","Nitrogen","نيتروجين",14.007,"لافلز",7],
+    [8,"O","Oxygen","أكسجين",15.999,"لافلز",8],
+    [9,"F","Fluorine","فلور",18.998,"هالوجين",10],
+    [10,"Ne","Neon","نيون",20.180,"غاز نبيل",10],
+    [11,"Na","Sodium","صوديوم",22.990,"فلز قلوي",12],
+    [12,"Mg","Magnesium","ماغنيسيوم",24.305,"فلز قلوي أرضي",12],
+    [13,"Al","Aluminium","ألومنيوم",26.982,"فلز بعد انتقالي",14],
+    [14,"Si","Silicon","سيليكون",28.085,"شبه فلز",14],
+    [15,"P","Phosphorus","فوسفور",30.974,"لافلز",16],
+    [16,"S","Sulfur","كبريت",32.06,"لافلز",16],
+    [17,"Cl","Chlorine","كلور",35.45,"هالوجين",18],
+    [18,"Ar","Argon","أرجون",39.948,"غاز نبيل",22],
+    [19,"K","Potassium","بوتاسيوم",39.098,"فلز قلوي",20],
+    [20,"Ca","Calcium","كالسيوم",40.078,"فلز قلوي أرضي",20],
+    [21,"Sc","Scandium","سكانديوم",44.956,"فلز انتقالي",24],
+    [22,"Ti","Titanium","تيتانيوم",47.867,"فلز انتقالي",26],
+    [23,"V","Vanadium","فاناديوم",50.942,"فلز انتقالي",28],
+    [24,"Cr","Chromium","كروم",51.996,"فلز انتقالي",28],
+    [25,"Mn","Manganese","منجنيز",54.938,"فلز انتقالي",30],
+    [26,"Fe","Iron","حديد",55.845,"فلز انتقالي",30],
+    [27,"Co","Cobalt","كوبالت",58.933,"فلز انتقالي",32],
+    [28,"Ni","Nickel","نيكل",58.693,"فلز انتقالي",30],
+    [29,"Cu","Copper","نحاس",63.546,"فلز انتقالي",34],
+    [30,"Zn","Zinc","زنك",65.38,"فلز انتقالي",34],
+    [31,"Ga","Gallium","جاليوم",69.723,"فلز بعد انتقالي",38],
+    [32,"Ge","Germanium","جيرمانيوم",72.630,"شبه فلز",42],
+    [33,"As","Arsenic","زرنيخ",74.922,"شبه فلز",42],
+    [34,"Se","Selenium","سيلينيوم",78.971,"لافلز",46],
+    [35,"Br","Bromine","بروم",79.904,"هالوجين",44],
+    [36,"Kr","Krypton","كريبتون",83.798,"غاز نبيل",48]
+  ].map(function(a){
+    return { no: a[0], sym: a[1], en: a[2], ar: a[3], mass: a[4], cat: a[5], neu: a[6] };
+  });
+
+  function bySym(sym){
+    for (var i = 0; i < EL.length; i++) if (EL[i].sym === sym) return EL[i];
+    return null;
+  }
+  function round(x, n){
+    var p = Math.pow(10, n == null ? 3 : n);
+    return Math.round((x + Number.EPSILON) * p) / p;
+  }
+  function fmt(x, n){
+    var v = round(x, n);
+    var s = v.toFixed(n == null ? 3 : n);
+    return s;
+  }
+
+  function search(q){
+    var s = String(q || "").trim().toLowerCase();
+    if (!s) return EL.slice();
+    return EL.filter(function(e){
+      return String(e.no) === s || e.sym.toLowerCase() === s ||
+        e.en.toLowerCase().indexOf(s) !== -1 || e.ar.indexOf(s) !== -1 ||
+        String(e.no).indexOf(s) === 0;
+    });
+  }
+
+  function molarMass(formula){
+    var f = String(formula || "").trim();
+    if (!f) return { error: "اكتب الصيغة الأول." };
+    var stack = [{ counts: {}, mult: 1 }], i = 0;
+    while (i < f.length){
+      var ch = f[i];
+      if (ch === "(" || ch === "["){
+        stack.push({ counts: {}, mult: 1 }); i++; continue;
+      }
+      if (ch === ")" || ch === "]"){
+        if (stack.length === 1) return { error: "قوس مقفول من غير ما يتفتح." };
+        var grp = stack.pop();
+        i++;
+        var num = "";
+        while (i < f.length && /[0-9]/.test(f[i])) { num += f[i]; i++; }
+        var m = num ? parseInt(num, 10) : 1;
+        for (var k in grp.counts){
+          if (!grp.counts.hasOwnProperty(k)) continue;
+          var g = stack[stack.length - 1];
+          g.counts[k] = (g.counts[k] || 0) + grp.counts[k] * m;
+        }
+        continue;
+      }
+      if (/[A-Z]/.test(ch)){
+        var sym = ch;
+        i++;
+        if (i < f.length && /[a-z]/.test(f[i])){ sym += f[i]; i++; }
+        var n2 = "";
+        while (i < f.length && /[0-9]/.test(f[i])) { n2 += f[i]; i++; }
+        var cnt = n2 ? parseInt(n2, 10) : 1;
+        if (!bySym(sym)) return { error: "الرمز " + sym + " مش موجود في العناصر اللي عندنا (أول 36 عنصر)." };
+        var top = stack[stack.length - 1];
+        top.counts[sym] = (top.counts[sym] || 0) + cnt;
+        continue;
+      }
+      if (/\s/.test(ch)){ i++; continue; }
+      return { error: "فيه حرف مش مفهوم في الصيغة: " + ch };
+    }
+    if (stack.length !== 1) return { error: "فيه قوس مفتوح من غير ما يتقفل." };
+    var counts = stack[0].counts, total = 0, parts = [], atoms = 0;
+    for (var s2 in counts){
+      if (!counts.hasOwnProperty(s2)) continue;
+      var el = bySym(s2);
+      total += el.mass * counts[s2];
+      atoms += counts[s2];
+      parts.push({ sym: s2, count: counts[s2], mass: el.mass, sub: el.mass * counts[s2] });
+    }
+    parts.sort(function(a, b){ return b.sub - a.sub; });
+    return { ok: true, total: total, totalRounded: round(total, 3), atoms: atoms, parts: parts, formula: f };
+  }
+
+  /* ---------- sound ---------- */
+  var actx = null;
+  function beep(freq, dur, type, vol){
+    if (state.muted) return;
+    try{
+      if (!actx) actx = new (window.AudioContext || window.webkitAudioContext)();
+      var o = actx.createOscillator(), g = actx.createGain();
+      o.type = type || "sine"; o.frequency.value = freq;
+      g.gain.value = vol == null ? 0.035 : vol;
+      o.connect(g); g.connect(actx.destination);
+      var t0 = actx.currentTime;
+      g.gain.setValueAtTime(g.gain.value, t0);
+      g.gain.exponentialRampToValueAtTime(0.0001, t0 + (dur || 0.08));
+      o.start(t0); o.stop(t0 + (dur || 0.08));
+    }catch(e){}
+  }
+  var sndBtn = document.getElementById("sndBtn");
+  function paintSound(){
+    sndBtn.setAttribute("aria-pressed", state.muted ? "false" : "true");
+    sndBtn.textContent = state.muted ? "🔇 الصوت" : "🔊 الصوت";
+  }
+  sndBtn.addEventListener("click", function(){ state.muted = !state.muted; paintSound(); save(); beep(640, 0.09); });
+
+  function $(id){ return document.getElementById(id); }
+  function save(){
+    try{
+      localStorage.setItem(KEY, JSON.stringify({ q: $("q").value, f: $("formula").value, sel: state.selected, muted: state.muted }));
+    }catch(e){}
+  }
+  function load(){
+    try{ var raw = localStorage.getItem(KEY); return raw ? JSON.parse(raw) : null; }catch(e){ return null; }
+  }
+  function copyText(text){
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ beep(880, 0.07); }, function(){ beep(240, 0.08, "square"); });
+    } else {
+      var ta = document.createElement("textarea");
+      ta.value = text; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand("copy"); }catch(e){}
+      document.body.removeChild(ta); beep(880, 0.07);
+    }
+  }
+
+  /* ---------- render ---------- */
+  function paintList(){
+    var rows = search($("q").value), html = "";
+    for (var i = 0; i < rows.length; i++){
+      var e = rows[i];
+      html += '<div class="on-row' + (e.no === state.selected ? " sel" : "") + '" data-no="' + e.no + '">' +
+        '<div class="no">' + e.no + '</div><div class="sym">' + e.sym + "</div>" +
+        '<div class="nm">' + e.ar + "</div>" +
+        '<div class="ms">' + e.mass + "</div></div>";
+    }
+    if (!rows.length) html = '<div class="on-row" style="cursor:default"><div class="no">—</div><div class="sym">?</div><div class="nm">مفيش عنصر بالبحث ده</div><div class="ms"></div></div>';
+    $("listBox").innerHTML = html;
+    $("countInfo").textContent = rows.length + " من " + EL.length + " عنصر";
+  }
+  function paintDetail(){
+    var e = null;
+    for (var i = 0; i < EL.length; i++) if (EL[i].no === state.selected) e = EL[i];
+    if (!e) return;
+    $("dSym").textContent = e.sym;
+    $("dName").textContent = e.ar;
+    $("dEn").textContent = e.en;
+    $("dNo").textContent = e.no;
+    $("dMass").textContent = e.mass;
+    $("dCat").textContent = e.cat;
+    $("dNeu").textContent = e.neu;
+    $("dPro").textContent = e.no;
+    $("dEle").textContent = e.no;
+  }
+  function paintMass(){
+    var res = molarMass($("formula").value);
+    var err = $("errBox");
+    if (res.error){
+      err.textContent = res.error; err.className = "on-err show";
+      $("massOut").textContent = "—";
+      return res;
+    }
+    err.className = "on-err";
+    var line = res.formula + " = " + fmt(res.total, 3) + " g/mol · " + res.atoms + " ذرة";
+    var parts = res.parts.map(function(p){ return p.sym + "×" + p.count + " (" + fmt(p.sub, 3) + ")"; }).join(" · ");
+    $("massOut").innerHTML = "<b>" + fmt(res.total, 3) + " g/mol</b>   ·   " + res.atoms + " ذرة\n" + parts;
+    return res;
+  }
+
+  /* ---------- events ---------- */
+  $("q").addEventListener("input", function(){ paintList(); save(); });
+  $("clearBtn").addEventListener("click", function(){ $("q").value = ""; paintList(); save(); beep(300, 0.07, "square", 0.03); });
+  $("listBox").addEventListener("click", function(e){
+    var r = e.target.closest("[data-no]");
+    if (!r) return;
+    state.selected = parseInt(r.getAttribute("data-no"), 10);
+    paintList(); paintDetail(); save();
+    beep(600, 0.06, "triangle", 0.03);
+  });
+  $("formula").addEventListener("input", function(){ paintMass(); save(); });
+  $("calcBtn").addEventListener("click", function(){ paintMass(); beep(700, 0.08); });
+  $("h2oBtn").addEventListener("click", function(){ $("formula").value = "H2O"; paintMass(); save(); beep(520, 0.07, "triangle", 0.03); });
+  $("massBtn2").addEventListener("click", function(){
+    $("formula").value = "H2O"; paintMass(); save(); beep(780, 0.1, "triangle");
+    document.getElementById("mass").scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+  $("copyBtn").addEventListener("click", function(){
+    var res = paintMass();
+    if (!res || res.error) return;
+    copyText("عنصر · Eng Amer Karim · AK125\nالصيغة: " + res.formula + "\nالكتلة المولية: " +
+      fmt(res.total, 3) + " g/mol\nعدد الذرات: " + res.atoms);
+  });
+  document.addEventListener("keydown", function(e){
+    var tag = (e.target && e.target.tagName || "").toLowerCase();
+    if (tag === "input" || tag === "textarea") return;
+    if (e.key === "m" || e.key === "M"){ sndBtn.click(); }
+  });
+
+  /* ---------- boot ---------- */
+  var saved = load();
+  if (saved){
+    if (saved.q) $("q").value = saved.q;
+    if (saved.f) $("formula").value = saved.f;
+    if (saved.sel) state.selected = saved.sel;
+    if (typeof saved.muted === "boolean") state.muted = saved.muted;
+  }
+  paintSound();
+  paintList(); paintDetail(); paintMass();
+
+  window.__onsor = {
+    elements: EL,
+    search: search,
+    molarMass: molarMass,
+    state: state,
+    select: function(no){ state.selected = no; paintList(); paintDetail(); save(); return no; },
+    render: function(){ paintList(); paintDetail(); paintMass(); return true; },
+    version: "1.0"
+  };
+})();
+</script>
+</body>
+</html>
